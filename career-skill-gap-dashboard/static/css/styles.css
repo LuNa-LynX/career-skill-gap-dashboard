@@ -1,0 +1,23 @@
+
+body {
+  background: #f7f7fb;
+}
+
+.card {
+  border: 0;
+}
+
+.border.rounded {
+  background: #fff;
+}
+
+.table-sm td, .table-sm th {
+  vertical-align: middle;
+}
+
+footer {
+  border-top: 1px solid rgba(0,0,0,0.08);
+  background: #fff;
+}
+
+

@@ -1,0 +1,96 @@
+{
+  "Python": [
+    { "title": "Python Official Tutorial", "type": "Docs", "url": "https://docs.python.org/3/tutorial/" },
+    { "title": "freeCodeCamp: Python for Beginners (YouTube)", "type": "Video", "url": "https://www.youtube.com/watch?v=rfscVS0vtbw" },
+    { "title": "Automate the Boring Stuff (Free Online Book)", "type": "Book", "url": "https://automatetheboringstuff.com/" }
+  ],
+  "SQL": [
+    { "title": "SQLBolt Interactive Lessons", "type": "Practice", "url": "https://sqlbolt.com/" },
+    { "title": "Mode SQL Tutorial", "type": "Tutorial", "url": "https://mode.com/sql-tutorial/" },
+    { "title": "LeetCode Database (Free Practice)", "type": "Practice", "url": "https://leetcode.com/problemset/database/" }
+  ],
+  "Excel": [
+    { "title": "ExcelJet: Excel Functions and Examples", "type": "Reference", "url": "https://exceljet.net/" },
+    { "title": "Microsoft Support: Excel Training", "type": "Tutorial", "url": "https://support.microsoft.com/en-us/excel" }
+  ],
+  "Power BI": [
+    { "title": "Microsoft Learn: Power BI", "type": "Tutorial", "url": "https://learn.microsoft.com/en-us/power-bi/" },
+    { "title": "Guy in a Cube (YouTube)", "type": "Video", "url": "https://www.youtube.com/c/GuyinaCube" }
+  ],
+  "Statistics": [
+    { "title": "Khan Academy: Statistics and Probability", "type": "Course", "url": "https://www.khanacademy.org/math/statistics-probability" },
+    { "title": "OpenIntro Statistics (Free Book)", "type": "Book", "url": "https://www.openintro.org/book/os/" }
+  ],
+  "Data Visualization": [
+    { "title": "Storytelling with Data (Blog)", "type": "Reading", "url": "https://www.storytellingwithdata.com/blog" },
+    { "title": "Matplotlib Tutorials", "type": "Docs", "url": "https://matplotlib.org/stable/tutorials/" }
+  ],
+  "HTML": [
+    { "title": "MDN: HTML", "type": "Docs", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML" }
+  ],
+  "CSS": [
+    { "title": "MDN: CSS", "type": "Docs", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS" },
+    { "title": "Flexbox Froggy", "type": "Practice", "url": "https://flexboxfroggy.com/" }
+  ],
+  "JavaScript": [
+    { "title": "MDN: JavaScript Guide", "type": "Docs", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" },
+    { "title": "javascript.info", "type": "Tutorial", "url": "https://javascript.info/" }
+  ],
+  "React": [
+    { "title": "React Official Docs", "type": "Docs", "url": "https://react.dev/learn" }
+  ],
+  "REST APIs": [
+    { "title": "MDN: HTTP Overview", "type": "Docs", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" },
+    { "title": "Postman Learning Center (Free)", "type": "Tutorial", "url": "https://learning.postman.com/" }
+  ],
+  "Git": [
+    { "title": "Pro Git (Free Book)", "type": "Book", "url": "https://git-scm.com/book/en/v2" },
+    { "title": "Learn Git Branching", "type": "Practice", "url": "https://learngitbranching.js.org/" }
+  ],
+  "Machine Learning": [
+    { "title": "Google Machine Learning Crash Course (Free)", "type": "Course", "url": "https://developers.google.com/machine-learning/crash-course" },
+    { "title": "scikit-learn Tutorials", "type": "Docs", "url": "https://scikit-learn.org/stable/tutorial/" }
+  ],
+  "Deep Learning": [
+    { "title": "Neural Networks and Deep Learning (Free Book)", "type": "Book", "url": "http://neuralnetworksanddeeplearning.com/" },
+    { "title": "PyTorch Tutorials", "type": "Docs", "url": "https://pytorch.org/tutorials/" }
+  ],
+  "NLP": [
+    { "title": "spaCy 101", "type": "Tutorial", "url": "https://spacy.io/usage/spacy-101" },
+    { "title": "NLTK Book (Free)", "type": "Book", "url": "https://www.nltk.org/book/" }
+  ],
+  "Pandas": [
+    { "title": "Pandas Official User Guide", "type": "Docs", "url": "https://pandas.pydata.org/docs/user_guide/index.html" }
+  ],
+  "NumPy": [
+    { "title": "NumPy Quickstart", "type": "Docs", "url": "https://numpy.org/doc/stable/user/quickstart.html" }
+  ],
+  "Cybersecurity Basics": [
+    { "title": "OWASP: Web Security Testing Guide", "type": "Docs", "url": "https://owasp.org/www-project-web-security-testing-guide/" },
+    { "title": "Cybrary (Free content varies)", "type": "Course", "url": "https://www.cybrary.it/" }
+  ],
+  "Networking": [
+    { "title": "Practical Networking", "type": "Tutorial", "url": "https://www.practicalnetworking.net/" },
+    { "title": "Cloudflare Learning: What is TCP/IP?", "type": "Reading", "url": "https://www.cloudflare.com/learning/" }
+  ],
+  "Linux": [
+    { "title": "Linux Journey", "type": "Tutorial", "url": "https://linuxjourney.com/" },
+    { "title": "The Linux Command Line (Free Book)", "type": "Book", "url": "http://linuxcommand.org/tlcl.php" }
+  ],
+  "OWASP Top 10": [
+    { "title": "OWASP Top 10 (Official)", "type": "Docs", "url": "https://owasp.org/www-project-top-ten/" }
+  ],
+  "Vulnerability Assessment": [
+    { "title": "Nmap Reference Guide", "type": "Docs", "url": "https://nmap.org/book/man.html" }
+  ],
+  "Incident Response": [
+    { "title": "NIST Computer Security Incident Handling Guide (SP 800-61)", "type": "Docs", "url": "https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final" }
+  ],
+  "Cloud Basics": [
+    { "title": "AWS Skill Builder (Free tier content varies)", "type": "Course", "url": "https://skillbuilder.aws/" },
+    { "title": "Microsoft Learn: Azure Fundamentals", "type": "Course", "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/" }
+  ],
+  "Node.js": [
+    { "title": "Node.js Docs: Getting Started", "type": "Docs", "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs" }
+  ]
+}
